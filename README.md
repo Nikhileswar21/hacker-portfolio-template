@@ -1,5 +1,5 @@
 # Hacker Portfolio Template
-[![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/Nikhileswar21/hacker-portfolio-template)
+
 
 A modern, responsive, hacker-themed portfolio website template built with React, Vite, and Tailwind CSS. This single-page application features a terminal-style aesthetic with smooth scrolling, elegant animations, and a clean, component-based structure.
 
